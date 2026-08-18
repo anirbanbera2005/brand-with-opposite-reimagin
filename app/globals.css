@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #02040a;
+  --foreground: #f3f4f6;
+  --accent-gold: #d4af37;
+  --accent-red: #3b0918;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  overflow-x: hidden;
+  background-color: #02040a;
+}
+
+/* Hide scrollbar for a cinematic feel */
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+html {
+  scrollbar-width: none;
+}
